@@ -1,7 +1,7 @@
 {
-  "created_at": "",
-  "description": "",
-  "download_url": "",
+  "created_at": "2026-12-30T10:05:23",
+  "description": "## [1.0.0-dev.2](https://github.com/thereolt/steamchat-morphe-patches/compare/v1.0.0-dev.1...v1.0.0-dev.2) (2026-12-30)\n\n### 🐛 Bug Fixes\n\n* **amoled:** Map Steam Chat primary canvas [#1](https://github.com/thereolt/steamchat-morphe-patches/issues/1)F2127 directly to pure base color ([6cf552d](https://github.com/thereolt/steamchat-morphe-patches/commit/6cf552daa136bea97b56bce5c7371d434dc37a0c)), closes [#1F2127](https://github.com/thereolt/steamchat-morphe-patches/issues/1F2127)",
+  "download_url": "https://github.com/thereolt/steamchat-morphe-patches/releases/download/v1.0.0-dev.2/patches-1.0.0-dev.2.mpp",
   "signature_download_url": "",
-  "version": ""
+  "version": "1.0.0-dev.2"
 }
