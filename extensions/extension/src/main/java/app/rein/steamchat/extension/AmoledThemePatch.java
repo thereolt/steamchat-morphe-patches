@@ -48,7 +48,7 @@ public final class AmoledThemePatch {
 
         // Only remap dark neutral / cool-slate backgrounds (Steam Chat uses #111318 .. #3C3F49).
         // Preserve bright surfaces and saturated colors (online blue, in-game green, badges, errors).
-        if (max > 72 || delta > 22) {
+        if (max > 76 || delta > 22) {
             return argb;
         }
 
@@ -58,10 +58,10 @@ public final class AmoledThemePatch {
         int bb = Color.blue(base);
 
         int lift;
-        if (max <= 34) {
+        if (max <= 40) {
             // Canvas & primary chrome (#111318, #121317, #1B1C20, #1F2127) -> pure base (#000000)
             lift = 0;
-        } else if (max <= 46) {
+        } else if (max <= 52) {
             // Secondary cards / message rows / headers (#212530, #23252A, #292C34, #2A2C34)
             lift = 10;
         } else {
