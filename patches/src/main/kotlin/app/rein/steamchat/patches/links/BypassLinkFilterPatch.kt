@@ -15,8 +15,8 @@ val bypassLinkFilterPatch = patch(
     name = "Bypass Steam link filter",
     description = "Unwraps steamcommunity.com/linkfilter redirects directly to their target URL and optionally strips tracking parameters (utm_*, fbclid, gclid, si, igsh, etc.).",
     default = true,
-    category = "Links & Web",
 ) {
+    category("Links & Web")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     extendWith(EXTENSION_PATH)
 

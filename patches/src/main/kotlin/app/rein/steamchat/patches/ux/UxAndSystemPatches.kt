@@ -16,8 +16,8 @@ val keepScreenAwakePatch = patch(
     name = "Keep screen awake",
     description = "Adds FLAG_KEEP_SCREEN_ON to MainActivity so the screen does not sleep while Steam Chat is open.",
     default = false,
-    category = "UX",
 ) {
+    category("UX")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(activityLifecycleHookPatch)
 
@@ -35,8 +35,8 @@ val preventBackgroundDisconnectPatch = patch(
     name = "Prevent background disconnect",
     description = "Prevents React Native's AppStateModule from immediately reporting background pauses so quick app switches do not drop the Steam CM WebSocket.",
     default = false,
-    category = "UX",
 ) {
+    category("UX")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
 
     execute {
@@ -49,8 +49,8 @@ val enableLandscapeAndMultiWindowPatch = patch(
     name = "Enable landscape and multi-window",
     description = "Unlocks full landscape rotation, tablet layouts, and Android split-screen multi-window support on MainActivity.",
     default = true,
-    category = "UX",
 ) {
+    category("UX")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
 
     execute {
@@ -70,8 +70,8 @@ val unlockScreenshotsPatch = patch(
     name = "Unlock screenshots",
     description = "Clears FLAG_SECURE on MainActivity so screenshots and screen recordings are always allowed.",
     default = false,
-    category = "UX",
 ) {
+    category("UX")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(activityLifecycleHookPatch)
 
@@ -89,8 +89,8 @@ val enableAndroidBackupPatch = patch(
     name = "Enable Android backup",
     description = "Sets android:allowBackup=\"true\" in AndroidManifest.xml so Steam Chat app data can be backed up via ADB or Android backup tools.",
     default = true,
-    category = "System",
 ) {
+    category("System")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
 
     execute {
@@ -105,8 +105,8 @@ val enableDeveloperToolsPatch = patch(
     name = "Enable developer tools",
     description = "Power-user debugging tools: enable Chrome DevTools WebView inspection and/or React Native's built-in Dev Menu.",
     default = false,
-    category = "Developer",
 ) {
+    category("Developer")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(activityLifecycleHookPatch)
 

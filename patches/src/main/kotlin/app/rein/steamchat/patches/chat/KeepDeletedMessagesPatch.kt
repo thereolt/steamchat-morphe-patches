@@ -12,8 +12,8 @@ val keepDeletedGroupMessagesPatch = patch(
     name = "Keep deleted group chat messages",
     description = "Filters incoming ChatRoomClient.NotifyChatMessageModified#1 events (including inside compressed Multi packets) so deleted group messages stay visible.",
     default = true,
-    category = "Chat",
 ) {
+    category("Chat")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 

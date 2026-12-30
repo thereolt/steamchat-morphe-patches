@@ -24,8 +24,8 @@ val amoledThemePatch = patch(
     name = "AMOLED black theme",
     description = "Remaps Steam Chat's dark grey surfaces, system bars, and splash screen to true OLED black while preserving accents and status colors.",
     default = true,
-    category = "Appearance",
 ) {
+    category("Appearance")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(activityLifecycleHookPatch)
     extendWith(EXTENSION_PATH)
@@ -88,8 +88,8 @@ val changeAppNamePatch = patch(
     name = "Change app name",
     description = "Customizes the Steam Chat launcher label and makes image sharing resolve the FileProvider authority dynamically (fixes sharing on cloned builds).",
     default = false,
-    category = "Appearance",
 ) {
+    category("Appearance")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     extendWith(EXTENSION_PATH)
 

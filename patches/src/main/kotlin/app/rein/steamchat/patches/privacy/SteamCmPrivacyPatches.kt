@@ -16,8 +16,8 @@ val hideTypingIndicatorPatch = patch(
     name = "Hide typing indicator",
     description = "Prevents Steam Chat from sending typing notifications to friends while you type.",
     default = true,
-    category = "Privacy",
 ) {
+    category("Privacy")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 
@@ -35,8 +35,8 @@ val disableReadReceiptsPatch = patch(
     name = "Disable read receipts",
     description = "Blocks outgoing Steam read acknowledgements so chats remain unread until you reply.",
     default = false,
-    category = "Privacy",
 ) {
+    category("Privacy")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 
@@ -77,8 +77,8 @@ val blockSteamTelemetryPatch = patch(
     name = "Block Steam telemetry",
     description = "Drops outgoing Steam usability metrics, React usage stats, client error reports, and experiment impression RPCs.",
     default = true,
-    category = "Privacy",
 ) {
+    category("Privacy")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 
@@ -96,8 +96,8 @@ val spoofPresencePatch = patch(
     name = "Spoof presence and block auto-away",
     description = "Controls outgoing Steam ClientChangeStatus packets: prevent automatic idle/away transitions, strip the mobile client flag, or force a fixed persona state.",
     default = false,
-    category = "Privacy",
 ) {
+    category("Privacy")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 
@@ -170,8 +170,8 @@ val blockMobilePushRegistrationPatch = patch(
     name = "Block mobile push registration",
     description = "Blocks MobileDevice.RegisterMobileDevice#1 and suppresses FCM token registration. Note: disables mobile push notifications.",
     default = false,
-    category = "Privacy",
 ) {
+    category("Privacy")
     compatibleWith(COMPATIBILITY_STEAM_CHAT)
     dependsOn(steamCmWebSocketHookPatch)
 
