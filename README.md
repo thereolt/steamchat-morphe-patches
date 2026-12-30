@@ -18,7 +18,11 @@ Tap the button below, or manually add this repository URL in **Morphe Manager â†
 ## Patches list
 
 <!-- PATCHES_START -->
-#### The patch list will be generated automatically on release.
+> **[v1.0.0-dev.1](https://github.com/thereolt/steamchat-morphe-patches/releases/tag/v1.0.0-dev.1)**&nbsp;&nbsp;&middot;&nbsp;&nbsp;`dev`&nbsp;&nbsp;&middot;&nbsp;&nbsp;**15 patches** across **1 app**&nbsp;&nbsp;&middot;&nbsp;&nbsp;[Full details](PATCHES.md)
+
+| # | App | Patches | Version | Package |
+|---|---|---|---|---|
+| 1 | <img src="https://publicmetadata.co.uk/com.valvesoftware.android.steam.friendsui" width="24" height="24" align="absmiddle" alt=""> [**Steam Chat**](PATCHES.md#steam-chat-comvalvesoftwareandroidsteamfriendsui) | 15 | `1.1` | [`com.valvesoftware.android.steam.friendsui`](https://play.google.com/store/apps/details?id=com.valvesoftware.android.steam.friendsui) |
 <!-- PATCHES_END -->
 
 ### Highlights
